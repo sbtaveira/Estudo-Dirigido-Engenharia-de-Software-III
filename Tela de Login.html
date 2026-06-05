@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Login</h1>
+</header>
+
+<div class="container">
+
+<form>
+
+<input type="email" placeholder="E-mail">
+
+<input type="password" placeholder="Senha">
+
+<button type="submit">Entrar</button>
+
+</form>
+
+</div>
+
+<script>
+function getQueryParam(name) {
+    return new URLSearchParams(window.location.search).get(name);
+}
+
+const loginForm = document.querySelector('form');
+if (loginForm) {
+    loginForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+        localStorage.setItem('isLoggedIn', 'true');
+        const redirect = getQueryParam('redirect') || 'index.html';
+        window.location.href = redirect;
+    });
+}
+</script>
+
+</body>
+</html>

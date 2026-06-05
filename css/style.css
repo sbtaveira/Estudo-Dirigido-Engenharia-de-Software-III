@@ -1,0 +1,76 @@
+body{
+    color:white;
+    margin:10px;
+    text-decoration:none;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+.banner{
+    background:#febd69;
+    padding:40px;
+    text-align:center;
+}
+
+.produtos{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    width:250px;
+    text-align:center;
+    box-shadow:0 2px 5px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#232f3e;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#37475a;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+table,
+th,
+td{
+    border:1px solid #ccc;
+}
+
+th,
+td{
+    padding:12px;
+    text-align:center;
+}

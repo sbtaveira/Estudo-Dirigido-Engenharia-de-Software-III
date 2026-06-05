@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrinho</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Carrinho de Compras</h1>
+</header>
+
+<div class="container">
+
+<table>
+
+<tr>
+    <th>Produto</th>
+    <th>Quantidade</th>
+    <th>Preço</th>
+</tr>
+
+<tr>
+    <td>Notebook Gamer</td>
+    <td>1</td>
+    <td>R$ 5.999,00</td>
+</tr>
+
+<tr>
+    <td>Headset Gamer</td>
+    <td>2</td>
+    <td>R$ 798,00</td>
+</tr>
+
+</table>
+
+<h2>Total: R$ 6.797,00</h2>
+
+<button type="button" onclick="verificarLoginPagamento()">Finalizar Compra</button>
+
+</div>
+
+<script>
+function verificarLoginPagamento(){
+    if (localStorage.getItem('isLoggedIn') === 'true'){
+        window.location.href = 'pagamento.html';
+    } else {
+        alert('Você precisa fazer login para finalizar a compra.');
+        window.location.href = 'login.html?redirect=pagamento.html';
+    }
+}
+</script>
+
+</body>
+</html>

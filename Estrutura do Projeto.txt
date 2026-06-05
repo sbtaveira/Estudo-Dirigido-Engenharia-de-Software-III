@@ -1,0 +1,16 @@
+LojaVirtual/
+│
+├── index.html
+├── clientes.html
+├── produtos.html
+├── carrinho.html
+├── pagamento.html
+├── login.html
+├── cadastro.html
+├── pedidos.html
+│
+├── css/
+│   └── style.css
+│
+└── js/
+    └── app.js

@@ -1,0 +1,11 @@
+Página inicial da loja virtual
+Cadastro de clientes
+Cadastro de produtos
+Carrinho de compras
+Sistema de pagamento
+Tela de login
+Tela de cadastro de usuários
+Tela de pedidos
+Layout responsivo
+Navegação entre páginas
+Estrutura preparada para integração com banco de dados
